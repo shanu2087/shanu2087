@@ -205,7 +205,7 @@ sequenceDiagram
 <br/>
 
 <!-- Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shanu2087&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=shanu2087&theme=tokyo-night&bg_color=0A1120&color=00D2FF&line=A78BFA&point=FFFFFF&area=true&hide_border=true" width="100%" />
 
 <!-- Waving Footer Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:0F2942,100:00D2FF&height=120&section=footer&animation=twinkling" width="100%" />
