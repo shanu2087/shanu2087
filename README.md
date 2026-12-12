@@ -188,7 +188,7 @@ sequenceDiagram
 
 <!-- GitHub Profile Trophy -->
 <a href="https://github.com/ryo-ma/github-profile-trophy">
-  <img src="https://github-profile-trophy.vercel.app/?username=shanu2087&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
+  <img src="https://github-profile-trophy-fork-two.vercel.app/?username=shanu2087&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="Trophies" />
 </a>
 
 <br/><br/>
